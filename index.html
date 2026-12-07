@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#075E54">
+  <title>Mon Coach Mathématique · 3e BEPC</title>
+  <link rel="manifest" href="./manifest-Dl26nxFa.json">
+  <link rel="icon" type="image/png" href="./icon-512-CcKDHiCS.png">
+  <link rel="apple-touch-icon" href="./icon-512-CcKDHiCS.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&display=swap">
+  <script type="module" crossorigin src="./index-oheSUYRr.js"></script>
+  <link rel="stylesheet" crossorigin href="./index-CCPLvUdE.css">
+</head>
+<body>
+  <header>
+    <h1>📐 Mon Coach Math 3e</h1>
+    <span id="network-status" class="badge-status">🟢 En ligne</span>
+  </header>
+
+  <nav id="sa-navbar" class="sa-navbar hidden" aria-label="Situations d'apprentissage"></nav>
+
+  <main class="container" id="app-content"></main>
+
+  <footer class="app-footer" style="max-width:680px; margin:20px auto 12px; padding:8px 12px; text-align:center; font-size:0.75rem; color:#64748b; border-top:1px solid #e2e8f0;">
+    Concepteur : Atizoun Plateny AMOUSSOU · atizoun@gmail.com · ATIZOUN DIGICOM
+  </footer>
+
+  <nav class="nav-bottom">
+    <button class="active" data-view="eleve">🎓 Séance</button>
+    <button data-view="coach">🤖 Coach IA</button>
+  </nav>
+
+  <script src="./auth-gate.js"></script>
+  <script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(console.error);
+  });
+}
+</script>
+  <script src="./install-fab.js" defer></script>
+</body>
+</html>

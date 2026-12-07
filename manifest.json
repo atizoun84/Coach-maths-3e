@@ -1,0 +1,17 @@
+{
+  "name": "Mon Coach Mathématique 3e",
+  "short_name": "CoachMath 3e",
+  "description": "Plateforme d'apprentissage quotidien du programme béninois de Mathématiques en 3e (BEPC)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7f6",
+  "theme_color": "#075E54",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
